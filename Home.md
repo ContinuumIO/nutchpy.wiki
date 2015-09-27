@@ -39,7 +39,7 @@ To process the entire data and to run through the urls, read the content. The co
 A sample output of 1 row of the above code would be as follows
 
 ```
-https://www.abc.com/xyz
+https://www.abc.com
 Version: 7
 Status: 1 (db_unfetched)
 Fetch time: Sat Sep 26 23:52:36 PDT 2015
@@ -49,8 +49,8 @@ Retry interval: 2592000 seconds (30 days)
 Score: 0.0
 Signature: null
 Metadata: 
- 	_repr_=https://www.abc.com/xyz
-	_pst_=moved(12), lastModified=0: https://www.cabelas.com/user/billing_address.jsp
+ 	_repr_=https://www.abc.com
+	_pst_=moved(12), lastModified=0: https://www.abc.com
 	Content-Type=text/html
 	_rs_=115
 
