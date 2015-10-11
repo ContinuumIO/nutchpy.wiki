@@ -56,3 +56,5 @@ Metadata:
 
 ```
 Using the above sample program, one can get all the details of the crawled database. We can get the status of the urls, whether it is fetched or not. We can also get the reason, as to why it failed and also mime-types of different fetched files.
+
+### Troubleshoot
